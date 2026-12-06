@@ -10,7 +10,7 @@ Komercyjna strona firmy przewozowej ze Sztumu. Przedstawia ofertę przewozów w 
 
 ## Zakres realizacji
 
-Stronę zaprojektowano i zbudowano od podstaw. Przygotowano wersje polską i angielską, katalog floty, podstronę American School Bus i formularz kontaktowy. Realizacja objęła wybór hostingu, konfigurację środowiska dla statycznego eksportu Next.js i formularza PHP oraz uruchomienie strony pod docelową domeną.
+Realizację wykonano samodzielnie, od ustalenia wymagań z klientem po uruchomienie strony pod docelową domeną. Zakres obejmował projekt i budowę strony w wersjach polskiej i angielskiej, katalog floty, podstronę American School Bus, formularz kontaktowy w PHP oraz wybór i konfigurację hostingu dla statycznego eksportu Next.js i formularza.
 
 ## Najważniejsze funkcje
 

@@ -10,7 +10,7 @@ A commercial website for a passenger transport company based in Sztum, Poland. V
 
 ## Project scope
 
-The site was designed and built from scratch in Polish and English, including a fleet catalog, an American School Bus page, and a contact form. The work also included selecting the hosting provider, configuring the environment for the Next.js static export and the PHP form, and launching the site on its production domain.
+This was a solo project, from defining the requirements with the client to launching the website on its production domain. The work included designing and building the site in Polish and English, creating the fleet catalog and American School Bus page, implementing the PHP contact form, and selecting and configuring hosting for the Next.js static export and the form.
 
 ## Main features
 
